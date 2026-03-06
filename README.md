@@ -1,22 +1,24 @@
-Projeto Calculadora em JavaScript
+# JavaScript Calculator Project
 
-Implementação de uma calculadora simplesem JavaScript com operações matemáticas básicas.
+Implementation of a simple calculator in JavaScript with basic mathematical operations.
 
-Conceitos utilizados:
+## Concepts used
 
-Funções
-Parâmetros
-Estruturas condicionais (if)
-Comparação estrita (===)
-Retorno de funções
+- Functions
+- Parameters
+- Conditional structures (if)
+- Strict comparison (===)
+- Function return values
 
-Operações implementadas:
+## Implemented operations
 
-Somar
-Subtrair
-Multiplicar
-Dividir
+- Addition
+- Subtraction
+- Multiplication
+- Division
 
-Execução:
+## How to run
+
+In the terminal, run:
 
 node app.js
